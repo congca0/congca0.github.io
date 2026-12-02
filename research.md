@@ -101,9 +101,6 @@ traffic, climate, health, and sociodemographic factors.
 
 ## Research Leadership and Funding
 
-**Principal Investigator, NIH K99/R00 Pathway to Independence Award**  
-*National Institutes of Health* · Under review
-
 **Lead Investigator, Approved MWCCS Scientific Concept (X24047)**  
 *MACS/WIHS Combined Cohort Study (MWCCS)* · 2024–2032
 
