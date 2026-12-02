@@ -1,13 +1,15 @@
 # Site settings
 title: "Cong Cao"
-description: "Cong Cao, Stanford University. Mechanism-informed causal AI for health."
+description: "Cong Cao, PhD, Stanford University School of Medicine. Causal AI and real-world evidence for obesity and metabolic disease treatment, surgery, and health policy."
 url: "https://congca0.github.io"
 baseurl: ""
 
 # Site author
 author:
-  name: ""
+  name: "Cong Cao"
   avatar: "profile.jpg"
+  bio: "Postdoctoral Scholar, Department of Surgery, Stanford University School of Medicine. Causal AI for obesity and metabolic disease, surgery, and health policy."
+  location: "Palo Alto, CA"
   linkedin: "cong-cao-70068839b"
   orcid: "https://orcid.org/0000-0001-8289-1705"
   googlescholar: "https://scholar.google.com/citations?user=KoFMlFQAAAAJ&hl=en"
