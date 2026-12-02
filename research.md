@@ -101,6 +101,12 @@ traffic, climate, health, and sociodemographic factors.
 
 ## Research Leadership and Funding
 
+**Principal Investigator, NIH K99/R00 Pathway to Independence Award**  
+*National Institutes of Health* · Under review
+
+**Google Cloud Academic Research Grant**  
+*Google Cloud* · 2026
+
 **Lead Investigator, Approved MWCCS Scientific Concept (X24047)**  
 *MACS/WIHS Combined Cohort Study (MWCCS)* · 2024–2032
 
