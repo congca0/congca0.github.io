@@ -40,15 +40,17 @@ estimates more reliable.
 
 ### Selected Work
 
-- [Where the Data End and the Mechanism Begins: Doubly Robust Causal Digital Twins for Treatment Strategies](https://ssrn.com/abstract=7651898)
+- [Where the Data End and the Mechanism Begins: Doubly Robust Causal Digital Twins for Treatment Strategies](https://arxiv.org/abs/2610.31706)
+
+- [When Reconstruction Is Not Enough: Doubly Robust Counterfactual and Interventional Mediation Analysis with Learned Multimodal Representations](https://arxiv.org/abs/2610.30220)
 
 - [When Prediction Error Is Not Enough: Evaluating Nuisance-Function Prediction for Causal Estimation](https://arxiv.org/abs/2609.00071)
 
 - [Causal Inference under Interference with Learned Exposure Mappings](https://arxiv.org/abs/2608.19224)
 
-- [AI-Assisted Causal Inference and Mediation Analyses of Environmental and Psychosocial Determinants of Subjective Cognitive Difficulties in the All of Us Research Program](https://www.medrxiv.org/content/10.64898/2026.06.18.26355982v2)
+- [AI-Assisted Causal Inference and Mediation Analyses of Environmental and Psychosocial Determinants of Subjective Cognitive Difficulties in the All of Us Research Program](https://arxiv.org/abs/2607.22640)
 
-- [Challenges and Recent Advances in Visual and Haptic Feedback for AI-Enhanced Teleoperated Robot-Assisted Surgery](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6777758)
+- [Challenges and Recent Advances in Visual and Haptic Feedback for AI-Enhanced Teleoperated Robot-Assisted Surgery](https://doi.org/10.2139/ssrn.6777758)
 
 ---
 
@@ -67,7 +69,7 @@ including cardiometabolic disease.
 
 ### Selected Work
 
-- [AI-driven Multimodal Representation Learning for Latent Mediation Structure Discovery of Socioeconomic Disadvantage, Psychosocial Factors, and Cardiometabolic Multimorbidity](https://www.medrxiv.org/content/10.64898/2026.06.17.26355907v2.full)
+- [AI-driven Multimodal Representation Learning for Latent Mediation Structure Discovery of Socioeconomic Disadvantage, Psychosocial Factors, and Cardiometabolic Multimorbidity](https://arxiv.org/abs/2608.04016)
 
 - [Different representation learning objectives recover distinct latent structures from the same psychometric data](https://arxiv.org/abs/2609.00100)
 
@@ -107,14 +109,16 @@ traffic, climate, health, and sociodemographic factors.
 **Google Cloud Academic Research Grant**  
 *Google Cloud* · 2026
 
+Cloud computing resources to support research in causal AI for precision medicine.
+
 **Lead Investigator, Approved MWCCS Scientific Concept (X24047)**  
 *MACS/WIHS Combined Cohort Study (MWCCS)* · 2024–2032
 
-I lead a project using causal machine learning to study environmental
-exposures, genetic susceptibility, and biological aging.
+I lead a project using causal machine learning to study how climate change,
+air pollution, and genetic factors shape biological aging among people with HIV.
 
 **Competitive Research Funding Recipient**  
-*COMPAMA, Norwegian Research Council* · 2022
+*Computational Economics and Optimization (COMPAMA), Research Council of Norway* · 2022
 
 Supported research activities and a visiting scholarship at the University of Pennsylvania.
 
