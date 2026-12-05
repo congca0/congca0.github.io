@@ -3,9 +3,10 @@ permalink: /
 author_profile: true
 ---
 
-I am a <strong style="color: #8B0000;">Causal AI researcher</strong> working at the intersection of <strong style="color: #8B0000;">causal inference, machine learning, and AI for precision health </strong>. I develop mechanism-informed causal AI methods to study complex biomedical and real-world data and better understand variation in health outcomes.  
+I am a <strong style="color: #8B0000;">Causal AI researcher</strong> working at the intersection of <strong style="color: #8B0000;">causal inference, machine learning, and AI for precision health</strong>. I develop mechanism-informed causal AI methods to study complex biomedical and real-world data and better understand variation in health outcomes.  
 
-I received my PhD in Economics, with a focus in Machine Learning, from the Norwegian University of Science and Technology in 2023. I have previously held research and teaching positions at Yale University and Caltech. I am currently a Postdoctoral Scholar at Stanford University. I also serve as a Nordic Co-Editor of the *Scandinavian Journal of Public Health* and an Associate Editor of *Biometrics*.
+I am a Postdoctoral Scholar in the Department of Surgery at Stanford University School of Medicine, where my current work compares metabolic and bariatric surgery with GLP-1 receptor agonist therapy for obesity. I received my PhD in Economics, with a focus in Machine Learning, from the Norwegian University of Science and Technology in 2023, and previously held research and teaching positions at Caltech and at Yale University, where I remain a Research Affiliate. I also serve as a Nordic Co-Editor of the *Scandinavian Journal of Public Health* and an Associate Editor of *Biometrics*. I am on the 2026–2027 academic job market.
+
 
 <ul class="profile-links">
   <li><a href="mailto:congc@stanford.edu"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>
@@ -488,7 +489,7 @@ I received my PhD in Economics, with a focus in Machine Learning, from the Norwe
         class="timeline-item"
         data-title="Göttingen"
         data-field="Genomics"
-        data-description="At University Medicine Göttingen, I worked with sequencing and transcriptomic data, adding genomics to my toolkit and gaining my first experience with high-dimensional biological data."
+        data-description="At University Medical Center Göttingen, I worked with sequencing and transcriptomic data, adding genomics to my toolkit and gaining my first experience with high-dimensional biological data."
       >
 
         <div class="click-here">
@@ -578,7 +579,7 @@ I received my PhD in Economics, with a focus in Machine Learning, from the Norwe
         class="timeline-item"
         data-title="Yale"
         data-field="Causal AI"
-        data-description="At Yale and VA, I brought together causal inference and AI to study heterogeneous treatment effects using large-scale health data. I also developed multimodal representation-learning approaches integrating clinical, socioeconomic, psychosocial, and biological information."
+        data-description="At Yale and the VA, I brought together causal inference and AI to study heterogeneous treatment effects using large-scale health data. I also developed multimodal representation-learning approaches integrating clinical, socioeconomic, psychosocial, and biological information."
       >
 
         <div class="click-here">
@@ -608,7 +609,7 @@ I received my PhD in Economics, with a focus in Machine Learning, from the Norwe
         class="timeline-item active"
         data-title="Stanford"
         data-field="Mechanism-Informed Causal AI for Precision Medicine"
-        data-description="At Stanford, I integrate causal inference, machine learning, and biomedical knowledge to develop mechanism-informed approaches for precision medicine and better understand variation in treatment response."
+        data-description="At Stanford, I integrate causal inference, machine learning, and biomedical knowledge to understand variation in treatment response, starting with obesity: who benefits more from metabolic and bariatric surgery or from GLP-1 receptor agonists, and why."
         >
 
         <div class="click-here">
@@ -659,7 +660,7 @@ I received my PhD in Economics, with a focus in Machine Learning, from the Norwe
       class="journey-description"
       id="journeyDescription"
     >
-      At Stanford, I integrate causal inference, machine learning, and biomedical knowledge to develop mechanism-informed approaches for precision medicine and better understand variation in treatment response.
+      At Stanford, I integrate causal inference, machine learning, and biomedical knowledge to understand variation in treatment response, starting with obesity: who benefits more from metabolic and bariatric surgery or from GLP-1 receptor agonists, and why.
     </p>
 
   </div>
@@ -796,6 +797,7 @@ I received my PhD in Economics, with a focus in Machine Learning, from the Norwe
 
 })();
 </script>
+
 
 
 
