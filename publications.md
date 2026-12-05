@@ -17,16 +17,6 @@ My citation record is on [Google Scholar](https://scholar.google.com/citations?u
 
 **Data resource:** **Cao C**. (2024). Rich data variables: Integration of ten years of daily weather, traffic, and air pollution data across six largest Norwegian cities. *[Science Data Bank](https://doi.org/10.57760/sciencedb.17721)*.
 
-## Submitted and Under Review
-
-1. **Cao C**. Where the data end and the mechanism begins: Doubly robust causal digital twins for treatment strategies. Under review, *Biometrika*. [arXiv:2610.31706](https://doi.org/10.48550/arXiv.2610.31706)
-2. **Cao C**. When reconstruction is not enough: Doubly robust counterfactual and interventional mediation analysis with learned multimodal representations. Submitted, *Statistics in Medicine*. [arXiv:2610.30220](https://doi.org/10.48550/arXiv.2610.30220)
-3. **Cao C**. AI-enhanced visual and haptic feedback in teleoperated robot-assisted surgery: Recent advances, challenges, and future directions. Submitted, *International Journal of Medical Robotics and Computer Assisted Surgery*. Preprint: [SSRN 6777758](https://doi.org/10.2139/ssrn.6777758)
-4. **Cao C**. Causal inference with interference under uncertain exposure mappings. Submitted, *Environmetrics*. [arXiv:2608.19224](https://doi.org/10.48550/arXiv.2608.19224)
-5. **Cao C**, Ma S. AI-driven multimodal representation learning for latent mediation structure discovery of socioeconomic disadvantage, psychosocial factors, and cardiometabolic multimorbidity. Submitted, *European Journal of Preventive Cardiology*. [arXiv:2608.04016](https://doi.org/10.48550/arXiv.2608.04016)
-6. **Cao C**, Ma S. AI-assisted longitudinal analyses of environmental and psychosocial determinants of subjective cognitive difficulties. Submitted, *Environmental Research: Health*. [arXiv:2607.22640](https://doi.org/10.48550/arXiv.2607.22640)
-7. **Cao C**, Kyriakides TC, Vrasidas P. Different representation learning objectives recover distinct latent structures from the same psychometric data. Submitted, *Behavior Research Methods*. [arXiv:2609.00100](https://doi.org/10.48550/arXiv.2609.00100)
-
 ## In Preparation
 
 1. **Cao C**, et al. Nonresponse, partial response, and weight recurrence after sleeve gastrectomy, gastric bypass, and GLP-1 receptor agonist therapy in a diverse US cohort. *Complete draft available upon request.*
