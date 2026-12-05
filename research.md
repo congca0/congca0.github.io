@@ -26,7 +26,7 @@ comparisons hold across health systems (All of Us, Stanford STARR, MarketScan, T
 
 - Applying shared definitions of obesity treatment outcomes across two electronic health record sources: All of Us and Stanford STARR. *Complete draft available upon request.*
 
-- Genetic insulin deficiency, early weight loss, and glycemic response to semaglutide or tirzepatide in type 2 diabetes. *Complete draft available upon request.*
+- Genetic insulin deficiency and glycemic response to semaglutide or tirzepatide in type 2 diabetes. *Complete draft available upon request.*
 
 ---
 
