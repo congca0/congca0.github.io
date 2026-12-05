@@ -34,14 +34,14 @@ Selected invited talks, seminars, and conference presentations.
 
 ## 2024
 
-**Modeling Impacts of Traffic, Air Pollution, and Weather Conditions on Cardiopulmonary Disease Mortality**  
-*Asia Meeting of the Econometric Society*
-
 **How to Better Predict the Effect of Urban Traffic and Weather on Air Pollution? Norwegian Evidence from Machine Learning Approaches**  
 *California Institute of Technology Bray Seminar; Caltech Postdoctoral Association Postdoc Launch Talk; Division of Geological and Planetary Sciences, California Institute of Technology; AERE Summer Workshop on Environment, Energy, and Transportation*
 
 **Climate Change and Urban Heat Stress**  
 *Harvard Center for Geographic Analysis Conference, International Symposium of Spatiotemporal Data Science*
+
+**Modeling Impacts of Traffic, Air Pollution, and Weather Conditions on Cardiopulmonary Disease Mortality**  
+*Asia Meeting of the Econometric Society*
 
 ---
 
