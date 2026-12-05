@@ -5,7 +5,7 @@ author_profile: true
 
 I am a <strong style="color: #8B0000;">Causal AI researcher</strong> working at the intersection of <strong style="color: #8B0000;">causal inference, machine learning, and AI for precision health</strong>. I develop mechanism-informed causal AI methods to study complex biomedical and real-world data and better understand variation in health outcomes.  
 
-I am a Postdoctoral Scholar in the Department of Surgery at Stanford University School of Medicine, where my current work compares metabolic and bariatric surgery with GLP-1 receptor agonist therapy for obesity. I received my PhD in Economics, with a focus in Machine Learning, from the Norwegian University of Science and Technology in 2023, and previously held research and teaching positions at Caltech and at Yale University, where I remain a Research Affiliate. I also serve as a Nordic Co-Editor of the *Scandinavian Journal of Public Health* and an Associate Editor of *Biometrics*. I am on the 2026–2027 academic job market.
+I am a Postdoctoral Scholar in the Department of Surgery at Stanford University School of Medicine, where my current work compares metabolic and bariatric surgery with GLP-1 receptor agonist therapy for obesity. I received my PhD in Economics, with a focus in Machine Learning, from the Norwegian University of Science and Technology in 2023, and previously held research and teaching positions at Caltech and at Yale University, where I remain a Research Affiliate. I also serve as a Nordic Co-Editor of the *Scandinavian Journal of Public Health* and an Associate Editor of *Biometrics*.
 
 
 <ul class="profile-links">
