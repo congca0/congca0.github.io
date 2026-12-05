@@ -24,9 +24,6 @@ Selected invited talks, seminars, and conference presentations.
 
 ## 2025
 
-**Invited Seminar**  
-*Department of Biostatistics and Health Data Science, Lehigh University College of Health*
-
 **Physics-Based Deep Learning for Predicting Urban Air Pollution Using Decadal Time Series Data**  
 *Harvard Center for Geographic Analysis Conference, The Geography of Digital Twins; Symposium on Spatiotemporal Data Science*
 
