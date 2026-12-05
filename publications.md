@@ -33,4 +33,4 @@ My citation record is on [Google Scholar](https://scholar.google.com/citations?u
 2. **Cao C**, et al. Do learned multimodal health record profiles improve prediction of nonresponse, weight recurrence, and treatment interruption after sleeve gastrectomy, gastric bypass, and GLP-1 receptor agonist therapy? Development and held-out validation in the All of Us Research Program. *Complete draft available upon request.*
 3. **Cao C**, et al. Applying shared definitions of obesity treatment outcomes across two electronic health record sources: All of Us and Stanford STARR. *Complete draft available upon request.*
 4. **Cao C**, et al. Environmental and sociodemographic associations across multiple epigenetic aging clocks in people living with HIV.*Complete draft available upon request.*
-5. **Cao C**. When prediction error is not enough: Evaluating nuisance-function prediction for causal estimation. [arXiv:2609.00071](https://doi.org/10.48550/arXiv.2609.00071)
+ 
