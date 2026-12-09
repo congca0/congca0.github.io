@@ -17,10 +17,19 @@ My citation record is on [Google Scholar](https://scholar.google.com/citations?u
 
 **Data resource:** **Cao C**. (2024). Rich data variables: Integration of ten years of daily weather, traffic, and air pollution data across six largest Norwegian cities. *[Science Data Bank](https://doi.org/10.57760/sciencedb.17721)*.
 
+## Submitted and Under Review
+
+1. **Cao C**. Where the data end and the mechanism begins: Doubly robust causal digital twins for treatment strategies. *[arXiv:2610.31706](https://arxiv.org/abs/2610.31706)*.
+2. **Cao C**. When reconstruction is not enough: Doubly robust counterfactual and interventional mediation analysis with learned multimodal representations. *[arXiv:2610.30220](https://arxiv.org/abs/2610.30220)*.
+3. **Cao C**. AI-enhanced visual and haptic feedback in teleoperated robot-assisted surgery: Recent advances, challenges, and future directions. *[SSRN 6777758](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6777758)*.
+4. **Cao C**, Ma S. AI-driven multimodal representation learning for latent mediation structure discovery of socioeconomic disadvantage, psychosocial factors, and cardiometabolic multimorbidity. *[arXiv:2608.04016](https://arxiv.org/abs/2608.04016)*.
+5. **Cao C**, Ma S. AI-assisted longitudinal analyses of environmental and psychosocial determinants of subjective cognitive difficulties. *[arXiv:2607.22640](https://arxiv.org/abs/2607.22640)*.
+6. **Cao C**. Causal inference with interference under uncertain exposure mappings. *[arXiv:2608.19224](https://arxiv.org/abs/2608.19224)*.
+7. **Cao C**, Kyriakides TC, Vrasidas P. Different representation learning objectives recover distinct latent structures from the same psychometric data. *[arXiv:2609.00100](https://arxiv.org/abs/2609.00100)*.
+
 ## In Preparation
 
-1. **Cao C**, et al. Nonresponse, partial response, and weight recurrence after sleeve gastrectomy, gastric bypass, and GLP-1 receptor agonist therapy in a diverse US cohort. *Complete draft available upon request.*
-2. **Cao C**, et al. Do learned multimodal health record profiles improve prediction of nonresponse, weight recurrence, and treatment interruption after sleeve gastrectomy, gastric bypass, and GLP-1 receptor agonist therapy? Development and held-out validation in the All of Us Research Program. *Complete draft available upon request.*
-3. **Cao C**, et al. Applying shared definitions of obesity treatment outcomes across two electronic health record sources: All of Us and Stanford STARR. *Complete draft available upon request.*
-4. **Cao C**, et al. Environmental and sociodemographic associations across multiple epigenetic aging clocks in people living with HIV.*Complete draft available upon request.*
- 
+1. **Cao C**. When prediction error is not enough: Evaluating nuisance-function prediction for causal estimation. *[arXiv:2609.00071](https://arxiv.org/abs/2609.00071)*. *Complete draft available upon request.*
+2. **Cao C**, et al. Nonresponse, partial response, and weight recurrence after sleeve gastrectomy, gastric bypass, and GLP-1 receptor agonist therapy in a diverse US cohort. *Complete draft available upon request.*
+3. **Cao C**, et al. Do learned multimodal health record profiles improve prediction of nonresponse, weight recurrence, and treatment interruption after sleeve gastrectomy, gastric bypass, and GLP-1 receptor agonist therapy? Development and held-out validation in the All of Us Research Program. *Complete draft available upon request.*
+4. **Cao C**, et al. Applying shared definitions of obesity treatment outcomes across two electronic health record sources: All of Us and Stanford STARR. *Complete draft available upon request.*
