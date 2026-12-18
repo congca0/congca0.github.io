@@ -26,10 +26,9 @@ My citation record is on [Google Scholar](https://scholar.google.com/citations?u
 5. **Cao C**, Ma S. AI-assisted longitudinal analyses of environmental and psychosocial determinants of subjective cognitive difficulties. *[arXiv:2607.22640](https://arxiv.org/abs/2607.22640)*.
 6. **Cao C**. Causal inference with interference under uncertain exposure mappings. *[arXiv:2608.19224](https://arxiv.org/abs/2608.19224)*.
 7. **Cao C**, Kyriakides TC, Vrasidas P. Different representation learning objectives recover distinct latent structures from the same psychometric data. *[arXiv:2609.00100](https://arxiv.org/abs/2609.00100)*.
+8. **Cao C**. When prediction error is not enough: Evaluating nuisance-function prediction for causal estimation. *[arXiv:2609.00071](https://arxiv.org/abs/2609.00071)*. 
 
 ## In Preparation
-
-1. **Cao C**. When prediction error is not enough: Evaluating nuisance-function prediction for causal estimation. *[arXiv:2609.00071](https://arxiv.org/abs/2609.00071)*. *Complete draft available upon request.*
+1. **Cao C**, et al. Applying shared definitions of obesity treatment outcomes across two electronic health record sources: All of Us and Stanford STARR. *Complete draft available upon request.*
 2. **Cao C**, et al. Nonresponse, partial response, and weight recurrence after sleeve gastrectomy, gastric bypass, and GLP-1 receptor agonist therapy in a diverse US cohort. *Complete draft available upon request.*
 3. **Cao C**, et al. Do learned multimodal health record profiles improve prediction of nonresponse, weight recurrence, and treatment interruption after sleeve gastrectomy, gastric bypass, and GLP-1 receptor agonist therapy? Development and held-out validation in the All of Us Research Program. *Complete draft available upon request.*
-4. **Cao C**, et al. Applying shared definitions of obesity treatment outcomes across two electronic health record sources: All of Us and Stanford STARR. *Complete draft available upon request.*
