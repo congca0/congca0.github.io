@@ -17,7 +17,7 @@ My citation record is on [Google Scholar](https://scholar.google.com/citations?u
 
 **Data resource:** **Cao C**. (2024). Rich data variables: Integration of ten years of daily weather, traffic, and air pollution data across six largest Norwegian cities. *[Science Data Bank](https://doi.org/10.57760/sciencedb.17721)*.
 
-## Preprints
+## Preprints and Under Review
 
 1. **Cao C**. Where the data end and the mechanism begins: Doubly robust causal digital twins for treatment strategies. *[arXiv:2610.31706](https://arxiv.org/abs/2610.31706)*.
 2. **Cao C**. When reconstruction is not enough: Doubly robust counterfactual and interventional mediation analysis with learned multimodal representations. *[arXiv:2610.30220](https://arxiv.org/abs/2610.30220)*.
